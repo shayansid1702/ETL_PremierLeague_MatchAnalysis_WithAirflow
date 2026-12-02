@@ -1,0 +1,29 @@
+{"timestamp":"2026-11-30T19:07:35.054105Z","level":"info","event":"::group::Pre Execute","logger":"task","filename":"task_runner.py","lineno":2412}
+{"timestamp":"2026-11-30T19:07:35.083159Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-11-30T19:07:35.085837Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_football.py","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-11-30T19:07:35.106560Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"etl_football.py","dag_id":"epl_etl_pipeline","bundle_prepare_ms":4,"dag_file_parse_ms":20,"map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-11-30T19:07:35.129448Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:35.130692Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:35.132037Z","level":"info","event":"Current task name:transform","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:35.133250Z","level":"info","event":"Dag name:epl_etl_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:35.129922Z","level":"info","event":"::endgroup::","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-11-30T19:07:35.135919Z","level":"info","event":"Starting transformation...","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.586768Z","level":"info","event":"Original dataset: (380, 120)","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.588182Z","level":"info","event":"Transformation completed!","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.589176Z","level":"info","event":"Final dataset: (380, 22)","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.590142Z","level":"info","event":"Saved to: /opt/airflow/project/data/processed/epl_matches_clean.csv","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.591184Z","level":"info","event":"   match_id       Date   Time  ... goal_difference match_result   season","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.592423Z","level":"info","event":"0         1 2024-08-16  20:00  ...               1     Home Win  2024-25","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.593397Z","level":"info","event":"1         2 2024-08-17  15:00  ...               2     Home Win  2024-25","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.594795Z","level":"info","event":"2         3 2024-08-17  15:00  ...              -3     Away Win  2024-25","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.596330Z","level":"info","event":"3         4 2024-08-17  12:30  ...              -2     Away Win  2024-25","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.597520Z","level":"info","event":"4         5 2024-08-17  15:00  ...               1     Home Win  2024-25","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.598529Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.599694Z","level":"info","event":"[5 rows x 22 columns]","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.691327Z","level":"info","event":"Transformation completed successfully!","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.691278Z","level":"info","event":"Done. Returned value was: None","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-11-30T19:07:37.691508Z","level":"info","event":"::group::Post Execute","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-11-30T19:07:37.719791Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.721073Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.722444Z","level":"info","event":"Task operator:<Task(PythonOperator): transform>","logger":"task.stdout"}
+{"timestamp":"2026-11-30T19:07:37.720056Z","level":"info","event":"::endgroup::","map_index":-1,"ti_id":"01a22dda-d697-75a3-ba49-09cb3719d937","try_number":1,"run_id":"manual__2026-11-30T19:07:26.178672+00:00","task_id":"transform","dag_id":"epl_etl_pipeline","logger":"task","filename":"task_runner.py","lineno":2379}
